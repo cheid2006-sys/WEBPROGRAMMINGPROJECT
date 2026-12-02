@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CareClinic - Find a doctor</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="navbar"></header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Book a doctor in minutes</h1>
+      <p>Browse our specialists, check their weekly hours and pick a free time slot.
+         The doctor confirms your visit and your medical history stays in one place.</p>
+      <a href="#doctors" class="btn">Find a doctor</a>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2>Specialties</h2>
+          <p class="muted small">Choose a specialty to filter the doctors below.</p>
+        </div>
+      </div>
+      <div id="specialties" class="chips"><span class="muted">Loading...</span></div>
+    </section>
+
+    <section class="section" id="doctors">
+      <div class="section-head">
+        <div>
+          <h2 id="doctorsTitle">All doctors</h2>
+          <p class="muted small" id="doctorsCount"></p>
+        </div>
+        <input type="search" id="search" class="search-input" placeholder="Search by doctor name...">
+      </div>
+      <div id="doctorList" class="grid grid-3"></div>
+    </section>
+  </main>
+
+  <footer>CareClinic &middot; Web Programming 1 project</footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

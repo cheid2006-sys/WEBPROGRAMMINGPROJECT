@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CareClinic - Book an appointment</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="navbar"></header>
+
+  <main class="container">
+    <p><a href="index.html#doctors">&larr; Back to doctors</a></p>
+    <div id="pageError" class="hidden"></div>
+
+    <div class="book-layout" id="bookLayout">
+      <!-- Left: doctor info and weekly hours -->
+      <aside class="card" id="doctorInfo">
+        <p class="muted">Loading doctor...</p>
+      </aside>
+
+      <!-- Right: booking steps -->
+      <section class="card">
+        <h2>Book an appointment</h2>
+        <div id="message" class="hidden"></div>
+
+        <h3 class="small muted" style="margin-top:1rem">1. Choose a day</h3>
+        <div id="days" class="days"></div>
+
+        <h3 class="small muted" style="margin-top:1.5rem">2. Choose a time (30 minutes)</h3>
+        <div id="slots" class="slots"><span class="muted small">Pick a day first.</span></div>
+        <div class="legend"><span>Grey = already booked or in the past</span></div>
+
+        <form id="bookForm" style="margin-top:1.5rem">
+          <div class="field">
+            <label for="reason">3. Reason for the visit</label>
+            <textarea id="reason" maxlength="1000" placeholder="Describe your symptoms or the reason for your visit"></textarea>
+          </div>
+          <div id="summary" class="summary hidden"></div>
+          <button type="submit" class="btn btn-block" id="bookBtn" style="margin-top:1rem" disabled>Confirm booking</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/book.js"></script>
+</body>
+</html>

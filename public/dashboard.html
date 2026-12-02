@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CareClinic - Dashboard</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="navbar"></header>
+
+  <main class="container">
+    <div class="section-head">
+      <div>
+        <h1 id="greeting">Dashboard</h1>
+        <p class="muted" id="subtitle"></p>
+      </div>
+      <a href="index.html#doctors" class="btn hidden" id="newBookingBtn">+ Book new appointment</a>
+    </div>
+
+    <div id="stats" class="stats"></div>
+
+    <div class="card">
+      <div id="tabs" class="tabs"></div>
+      <div id="content"><p class="muted">Loading...</p></div>
+    </div>
+  </main>
+
+  <!-- Medical record form (doctors) -->
+  <div id="recordModal" class="modal-backdrop hidden">
+    <div class="modal">
+      <h2>Add medical record</h2>
+      <p class="muted small" id="recordFor"></p>
+      <div id="recordMessage" class="hidden"></div>
+      <form id="recordForm">
+        <div class="field">
+          <label for="diagnosis">Diagnosis *</label>
+          <textarea id="diagnosis" required></textarea>
+        </div>
+        <div class="field">
+          <label for="treatment">Treatment</label>
+          <textarea id="treatment"></textarea>
+        </div>
+        <div class="field">
+          <label for="notes">Notes</label>
+          <textarea id="notes"></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-light" id="recordCancel">Cancel</button>
+          <button type="submit" class="btn" id="recordSave">Save record</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
